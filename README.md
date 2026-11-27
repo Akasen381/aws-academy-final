@@ -54,22 +54,3 @@ Al probar el modelo con `RandomForestClassifier` y `GridSearchCV` en la instanci
 
 Por otro lado, guardar tanto `modelo_fraude_opt.pkl` como `scaler_fraude.pkl` tiene mucho sentido pensando en llevar esto a producción. Si solo guardáramos el modelo y no el escalador, los datos nuevos que lleguen en el futuro no tendrían la misma escala con la que se entrenó y las predicciones fallarían. Tener ambos archivos listos evita volver a entrenar cada vez y facilita subirlos a un bucket de AWS S3 o cargarlos directamente en una API para responder peticiones al momento.
 
-> **Nota:** Al finalizar las pruebas en el laboratorio, detener la instancia EC2 desde la consola de AWS para optimizar los créditos disponibles.
-
-```
-
----
-
-### Cómo agregarlo y subirlo a GitHub desde tu EC2
-
-```bash
-nano README.md
-# Pega el contenido, guarda con Ctrl + O, Enter y sal con Ctrl + X
-
-git add README.md
-git commit -m "Agregar README con resultados y conclusión de la práctica"
-git push origin main
-
-```
-
-¿Quieres que le agreguemos alguna sección extra, como los comandos exactos de tu matriz de confusión o el reporte de clasificación?
