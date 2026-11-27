@@ -1,4 +1,4 @@
-Aquí tienes un `README.md` listo para copiar y pegar en tu repositorio de GitHub (`aws-academy-final` o el que estés usando), integrando el contexto de la práctica, la ejecución en EC2, los comentarios sobre métricas y la conclusión en un tono natural. Solo reemplaza los valores entre corchetes `[...]` con los datos exactos que te arrojó tu ejecución si deseas detallarlos.
+
 
 ```markdown
 # Detección de Fraude con GridSearchCV y Serialización en AWS EC2
